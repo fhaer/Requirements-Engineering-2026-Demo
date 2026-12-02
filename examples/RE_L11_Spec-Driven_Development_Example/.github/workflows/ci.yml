@@ -1,0 +1,25 @@
+name: Tempo CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: preparation/package-lock.json
+      - name: Install
+        working-directory: preparation
+        run: npm ci
+      - name: Test
+        working-directory: preparation
+        run: npm test
+      - name: Build
+        working-directory: preparation
+        run: npm run build
