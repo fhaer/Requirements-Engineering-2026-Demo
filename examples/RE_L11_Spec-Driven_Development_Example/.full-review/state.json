@@ -1,0 +1,16 @@
+{
+  "target": ".",
+  "status": "in_progress",
+  "flags": {
+    "security_focus": false,
+    "performance_critical": false,
+    "strict_mode": false,
+    "framework": "React 19 / Vite / Express 5 / TypeScript"
+  },
+  "current_step": "checkpoint-1",
+  "current_phase": 2,
+  "completed_steps": [0, "1A", "1B", "2A", "2B"],
+  "files_created": ["00-scope.md", "01-quality-architecture.md", "02-security-performance.md"],
+  "started_at": "2026-12-02T06:48:37Z",
+  "last_updated": "2026-12-02T06:48:37Z"
+}
